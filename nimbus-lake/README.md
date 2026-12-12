@@ -95,11 +95,3 @@ blocs. Les données des démonstrations sont synthétiques.
 
 Les [mesures de performance](docs/mesures.md) détaillent le partitionnement, le débordement DuckDB et l’effet de l’AQE.
 
-## Ma contribution
-
-Le support ESEO fournit les énoncés, les schémas, le générateur synthétique,
-les scripts de référence et les tests. La base du rendu porte sur le pipeline
-Parquet et les analyses DuckDB des blocs 1 et 2. La version portfolio a été
-complétée avec l’aide de ChatGPT pour la publication et la maintenance Iceberg,
-les traitements Spark, les défis et les démos. Le workflow
-[Tests](.github/workflows/tests.yml) configure Pytest et mypy.
